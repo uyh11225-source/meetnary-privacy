@@ -1,21 +1,8 @@
-# Meetnary legal pages (static)
+# Meetnary legal pages
 
-Publish the contents of this folder to a **separate** GitHub Pages site (suggested repository name: `meetnary-privacy`).
+The public pages are hosted by the `uyh11225-source/meetnary-privacy` GitHub Pages site:
 
-## Suggested public URLs (after you create the repo and enable Pages)
+- https://uyh11225-source.github.io/meetnary-privacy/privacy-policy.html
+- https://uyh11225-source.github.io/meetnary-privacy/terms.html
 
-- `https://<github-username>.github.io/meetnary-privacy/`
-- `https://<github-username>.github.io/meetnary-privacy/privacy-policy.html`
-- `https://<github-username>.github.io/meetnary-privacy/terms.html`
-
-Do **not** point the mobile app to these URLs until Pages is live.
-
-## App configuration (when deployed)
-
-Set environment variable for builds:
-
-`EXPO_PUBLIC_PRIVACY_POLICY_URL=https://<github-username>.github.io/meetnary-privacy/privacy-policy.html`
-
-Optional terms URL (not wired in app UI yet):
-
-`EXPO_PUBLIC_TERMS_URL=.../terms.html`
+The app opens both pages from Settings using the URLs in `constants/legal.ts`. Keep the public copy synchronized with these source files. Publish changes only after reviewing the rendered pages.
